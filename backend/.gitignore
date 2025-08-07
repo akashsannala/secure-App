@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+src/.env
+src/__pycache__
+src/backend.egg-info
+src/database.db
+pyproject.toml
+uv.lock
+llm_response.json
+database.db
+.python-version
+
+# Virtual environments
+.venv
